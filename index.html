@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)https://medicalcertificate-ssv.netlify.app/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=518ec2af-9a0a-4c92-a346-5192cfc43cec
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6719e26e6264c45f6f4c</title>
+  <link rel="stylesheet" href="./index_files/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="./index_files/logo-removebg-preview.png" alt="Logo" class="logo">
+      <h1>Министерство здравоохранения Республики Узбекистан</h1>
+    </header>
+    <form class="form" id="codeForm">
+      <label for="code">Код подтверждения</label>
+      <input type="text" id="code" placeholder="Введите код">
+      <div class="error" id="errorMsg" style="display: none;">Необходимо заполнить</div>
+      <button type="submit">Подтвердить</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('codeForm').addEventListener('submit', function (event) {
+      event.preventDefault(); // Formani yuborishni bloklash
+
+      const codeInput = document.getElementById('code').value.trim();
+      const errorMsg = document.getElementById('errorMsg');
+
+      // Tekshirish: Faqat raqamlar kiritilgan bo'lishi kerak
+      if (!/^\d+$/.test(codeInput)) {
+        errorMsg.style.display = 'block'; // Xatolikni ko'rsatish
+      } else {
+        errorMsg.style.display = 'none'; // Xatolikni yashirish
+        // PDF saytiga yo'naltirish
+        window.location.href = './MAMASIDDIQOV-ISMOIL.html';
+      }
+    });
+  </script>
+
+
+</body></html>
